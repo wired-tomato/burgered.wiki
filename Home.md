@@ -3,7 +3,7 @@
 ## Making vanilla items into ingredients
 You can make any vanilla (or modded item) into a burger ingredient with datapacks!
 
-In the <namespace> folder create a new folder called `burgered/stackables`
+In the \<namespace\> folder create a new folder called `burgered/stackables`
 
 In this folder create a json file, call it whatever you want.
 
